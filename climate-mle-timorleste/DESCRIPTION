@@ -1,0 +1,20 @@
+Type: Shiny
+Title: Interactive Maximum Likelihood Estimation for Timor-Leste Climate Indicators
+Description: STS3409 Computational Statistics, Group Assignment 1. A ShinyR
+    dashboard that fits probability distributions by maximum likelihood to
+    66 years (1960-2025) of daily ERA5 reanalysis data for Dili, Timor-Leste.
+Version: 0.1.0
+License: MIT
+Depends: R (>= 4.1.0)
+Imports:
+    shiny (>= 1.7.0),
+    bslib (>= 0.5.0),
+    plotly,
+    DT,
+    numDeriv,
+    dplyr,
+    readr
+Suggests:
+    fitdistrplus,
+    evd,
+    rsconnect

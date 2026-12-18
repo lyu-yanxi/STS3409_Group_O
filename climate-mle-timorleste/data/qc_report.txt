@@ -1,0 +1,24 @@
+QC report generated 2026-12-12 22:02:27.454432
+Source grid cell: lat -8.5, lon 125.75, elevation 7 m, timezone Asia/Dili
+Rows read: 24107  (1960-01-01 to 2025-12-31)
+Expected days in calendar: 24107
+Duplicated dates: 0
+Missing dates filled as NA: 0
+Missing values in tmax: 0
+Missing values in tmin: 0
+Missing values in prcp: 0
+Missing values in wind: 0
+Missing values in srad: 0
+Out-of-range tmax set to NA: 0
+Out-of-range tmin set to NA: 0
+Out-of-range prcp set to NA: 0
+Out-of-range wind set to NA: 0
+Out-of-range srad set to NA: 0
+Days with tmin > tmax set to NA: 0
+Wet days (>= 1 mm): 10997 (45.6%)
+Years retained for annual maxima: 66
+Requirement n >= 18,250 for tmax: n = 24107  -> PASS
+Requirement n >= 18,250 for tmin: n = 24107  -> PASS
+Requirement n >= 18,250 for prcp: n = 24107  -> PASS
+Requirement n >= 18,250 for wind: n = 24107  -> PASS
+Requirement n >= 18,250 for srad: n = 24107  -> PASS

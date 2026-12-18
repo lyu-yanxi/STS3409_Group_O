@@ -1,0 +1,55 @@
+/* Plain, quiet styling: white page, thin rules, one data colour. */
+
+body { color: #1F2933; font-variant-numeric: tabular-nums; }
+
+/* Top bar: white with a thin rule, tabs underlined when active */
+.navbar { background: #FFFFFF !important; border-bottom: 1px solid #DDE1E5; box-shadow: none; }
+.navbar-brand { font-weight: 600; color: #1F2933 !important; font-size: 1.05rem; }
+.navbar .nav-link { color: #5B6770 !important; padding-bottom: .55rem; border-bottom: 2px solid transparent; }
+.navbar .nav-link:hover { color: #1F2933 !important; }
+.navbar .nav-link.active { color: #0F5E78 !important; border-bottom-color: #0F5E78; }
+
+/* Sidebar */
+.bslib-sidebar-layout > .sidebar { background: #F5F6F7; border-right: 1px solid #DDE1E5; }
+.bslib-sidebar-layout { border: none !important; box-shadow: none !important; }
+.sidebar .form-label, .sidebar label { font-weight: 500; font-size: .88rem; }
+.sidebar .help { color: #5B6770; font-size: .82rem; line-height: 1.4; margin-top: -.4rem; }
+
+/* Cards: flat, thin border, no shadow */
+.card { box-shadow: none !important; border: 1px solid #DDE1E5; }
+.card-header { background: #FFFFFF; font-weight: 600; font-size: .95rem; border-bottom: 1px solid #DDE1E5; }
+.card .note { color: #5B6770; font-size: .84rem; line-height: 1.45; margin: .5rem 0 0; }
+
+/* Sub-tabs inside the explorer */
+.nav-tabs .nav-link { color: #5B6770; }
+.nav-tabs .nav-link.active { color: #1F2933; font-weight: 600; }
+
+/* One-line summary of what is fitted */
+.fit-summary { border-left: 3px solid #0F5E78; padding: .15rem 0 .15rem .75rem; margin: 0 0 1rem; color: #1F2933; }
+.fit-error { border-left: 3px solid #B42318; padding: .15rem 0 .15rem .75rem; margin: 0 0 1rem; color: #B42318; }
+
+/* Key numbers in a row, separated by rules */
+.stat-strip { display: flex; flex-wrap: wrap; border-top: 1px solid #DDE1E5; border-bottom: 1px solid #DDE1E5; margin-bottom: 1rem; }
+.stat { flex: 1 1 140px; padding: .6rem 1rem .6rem 0; }
+.stat + .stat { border-left: 1px solid #DDE1E5; padding-left: 1rem; }
+.stat-label { color: #5B6770; font-size: .82rem; }
+.stat-value { font-size: 1.3rem; font-weight: 600; }
+
+/* Tables */
+table.dataTable { font-size: .88rem; }
+table.dataTable thead th { font-weight: 600; border-bottom: 1px solid #DDE1E5 !important; }
+pre { background: #F5F6F7; border: 1px solid #DDE1E5; font-size: .82rem; white-space: pre-wrap; }
+
+/* About page */
+.about { max-width: 46rem; padding: 2rem 1.5rem; }
+.about h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: .75rem; }
+.about h3 { font-size: 1.05rem; font-weight: 600; margin-top: 1.75rem; }
+.about dl { display: grid; grid-template-columns: 9rem 1fr; gap: .35rem 1rem; }
+.about dt { color: #5B6770; font-weight: 400; }
+.about dd { margin: 0; }
+
+.btn-primary { font-weight: 500; }
+:focus-visible { outline: 2px solid #0F5E78; outline-offset: 2px; }
+
+/* Tables size to their rows instead of stretching to fill the card */
+.card .datatables.html-widget { height: auto !important; flex: 0 0 auto !important; }
